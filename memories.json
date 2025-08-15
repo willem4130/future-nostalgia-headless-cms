@@ -1,0 +1,209 @@
+{
+  "memories": [
+    {
+      "id": "mem_1755279551697_t9l5zmyzo",
+      "content": "Project: Headless CMS band website with Payload\nRequirements:\n- Hero section\n- Tour agenda/planning\n- Gallery \n- Bio\n- NextJS + TailwindCSS frontend\n- Slick, professional design\n- Demo-ready for client presentation\n- 30-minute timeline\n\nTech stack: Payload CMS (headless) + NextJS frontend + TailwindCSS styling",
+      "type": "general",
+      "tags": [
+        "general",
+        "project-planning",
+        "payload-cms",
+        "band-website",
+        "nextjs",
+        "tailwindcss"
+      ],
+      "timestamp": "2025-08-15T17:39:11.697Z",
+      "accessCount": 1,
+      "lastAccessed": "2025-08-15T18:12:12.600Z",
+      "lastVerified": "2025-08-15T17:39:11.697Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755280107404_fjpx5umh1",
+      "content": "Setting up NextJS 14 project with TypeScript and TailwindCSS for band website demo. User has 30-minute deadline for client demo. Need: NextJS 14, TypeScript, TailwindCSS, basic folder structure, minimal layout, production-ready setup.",
+      "type": "config",
+      "tags": [
+        "config",
+        "typescript",
+        "nextjs",
+        "tailwindcss",
+        "band-website",
+        "demo",
+        "production-ready"
+      ],
+      "timestamp": "2025-08-15T17:48:27.404Z",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T17:48:27.404Z",
+      "lastVerified": "2025-08-15T17:48:27.404Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755280381888_gfh6xr4me",
+      "content": "Successfully set up NextJS 14 band website demo project. Location: /Users/willemvandenberg/Development/HeadlessCMS/band-website-demo. Features: TypeScript, TailwindCSS, responsive design, modern purple/dark theme, production-ready build system. Includes basic component structure, utilities, types, and mobile-responsive navigation. All builds and lints pass successfully. Ready for client demo.",
+      "type": "general",
+      "tags": [
+        "general",
+        "typescript",
+        "nextjs",
+        "success",
+        "band-website",
+        "demo",
+        "production-ready",
+        "tailwindcss"
+      ],
+      "timestamp": "2025-08-15T17:53:01.888Z",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T17:53:01.888Z",
+      "lastVerified": "2025-08-15T17:53:01.888Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755280445525_vhxq9fudt",
+      "content": "Creating band website components for \"Neon Dreams\" demo. Project has Next.js 15 + TailwindCSS 4 setup. Building: Hero, Tour Dates, Gallery, Bio components with dark theme and purple/neon accents. Speed is critical for client demo.",
+      "type": "config",
+      "tags": [
+        "config",
+        "neon-dreams",
+        "band-website",
+        "demo",
+        "nextjs",
+        "tailwind"
+      ],
+      "timestamp": "2025-08-15T17:54:05.525Z",
+      "context": "Band website demo project for client presentation",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T17:54:05.525Z",
+      "lastVerified": "2025-08-15T17:54:05.525Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755280656177_aq7jiicks",
+      "content": "Successfully created complete Neon Dreams band website with all components: Hero section with animated neon effects, Tour Dates with realistic show data, Gallery with lightbox functionality, Bio with band story and member profiles, updated Navigation, Footer with social links, and enhanced global CSS with custom animations and neon theme. All components use modern dark theme with purple/pink/blue neon accents, are mobile responsive, and include professional band website aesthetics.",
+      "type": "general",
+      "tags": [
+        "general",
+        "neon-dreams",
+        "completed",
+        "band-website",
+        "demo",
+        "nextjs",
+        "components"
+      ],
+      "timestamp": "2025-08-15T17:57:36.177Z",
+      "context": "Completed band website demo for client presentation - ready for localhost:3005",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T17:57:36.177Z",
+      "lastVerified": "2025-08-15T17:57:36.177Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755280685588_n2rel9p4e",
+      "content": "User provided Future Nostalgia tribute band assets:\n- Video: /Users/willemvandenberg/Desktop/_Future Nostalgia/_WEAVY/weavy-Video Upscale 16-9 _ Real-ESRGAN video-2025-08-09 at 07.52.57.mp4 (for hero/background)\n- Logo video: /Users/willemvandenberg/Desktop/_Future Nostalgia/03. social_willem4130_logo_design_for_tribute_band_FUTURE_NOSTALGIA_larg_b6b5c1e5-3a7d-45b8-865c-8605e2b1b2a4_0.mp4\n- Logo images: 2x PNG files with Future Nostalgia logo designs\n\nNeed to update band website from \"Neon Dreams\" to \"Future Nostalgia\" and integrate these real assets",
+      "type": "general",
+      "tags": [
+        "general",
+        "future-nostalgia",
+        "tribute-band",
+        "assets",
+        "logo",
+        "video"
+      ],
+      "timestamp": "2025-08-15T17:58:05.588Z",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T17:58:05.588Z",
+      "lastVerified": "2025-08-15T17:58:05.588Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755280999731_9ibwj15aj",
+      "content": "✅ COMPLETED: Future Nostalgia Band Website Demo\n\nSUCCESS METRICS:\n- Build passes with zero errors (only 2 minor img warnings)\n- All components functional and responsive\n- Real assets integrated: hero video, 2 logo PNGs\n- Professional Dua Lipa tribute band branding\n- Demo-ready for client presentation in under 30 minutes\n\nFINAL STATUS:\n- Website running on localhost:3005\n- All 8 planned tasks completed\n- Production build successful\n- Ready for client demo\n\nDELIVERED FEATURES:\n1. Hero section with background video and logo\n2. Professional navigation with logo\n3. Tour dates with realistic venues/dates\n4. Photo gallery with lightbox modal\n5. Band bio adapted for tribute band\n6. Responsive design throughout\n7. Future Nostalgia branding integrated",
+      "type": "general",
+      "tags": [
+        "general",
+        "project-complete",
+        "future-nostalgia",
+        "demo-ready",
+        "success"
+      ],
+      "timestamp": "2025-08-15T18:03:19.731Z",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T18:03:19.731Z",
+      "lastVerified": "2025-08-15T18:03:19.731Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755281376030_hkcvgfmk4",
+      "content": "NextJS development server error at /Users/willemvandenberg/Development/HeadlessCMS/band-website-demo - ENOENT errors for missing build manifest files in .next/static/development/ directory. Corrupted build cache needs cleaning.",
+      "type": "error",
+      "tags": [
+        "error",
+        "nextjs",
+        "build-error",
+        "cache-corruption",
+        "ENOENT"
+      ],
+      "timestamp": "2025-08-15T18:09:36.030Z",
+      "context": "Client presentation prep - demo needs to work",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T18:09:36.030Z",
+      "lastVerified": "2025-08-15T18:09:36.030Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755281518338_30xfgh0f3",
+      "content": "Fixed NextJS build cache corruption by: 1) Removed .next directory, 2) Cleaned npm cache, 3) Removed and reinstalled node_modules, 4) Server now running on http://localhost:3004. Client demo ready.",
+      "type": "solution",
+      "tags": [
+        "solution",
+        "nextjs",
+        "fixed",
+        "cache-clean",
+        "demo-ready"
+      ],
+      "timestamp": "2025-08-15T18:11:58.338Z",
+      "context": "Problem resolved - demo working for client presentation",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T18:11:58.338Z",
+      "lastVerified": "2025-08-15T18:11:58.338Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755283487952_086k1ihen",
+      "content": "Successfully connected NextJS frontend to headless CMS API. Updated 4 components:\n\n1. Hero component (/Users/willemvandenberg/Development/HeadlessCMS/band-website-demo/src/components/ui/hero.tsx):\n   - Fetches from http://localhost:3005/api/hero\n   - Dynamic title, tagline, description, logo, video, and buttons\n   - Loading state and error fallback implemented\n\n2. TourDates component (/Users/willemvandenberg/Development/HeadlessCMS/band-website-demo/src/components/ui/tour-dates.tsx):\n   - Fetches from http://localhost:3005/api/tours\n   - Dynamic tour date listings with status\n   - Loading state and error fallback implemented\n\n3. Gallery component (/Users/willemvandenberg/Development/HeadlessCMS/band-website-demo/src/components/ui/gallery.tsx):\n   - Fetches from http://localhost:3005/api/gallery\n   - Dynamic gallery images with metadata\n   - Loading state and error fallback implemented\n\n4. Bio component (/Users/willemvandenberg/Development/HeadlessCMS/band-website-demo/src/components/ui/bio.tsx):\n   - Fetches from http://localhost:3005/api/bio\n   - Dynamic mission, band members, and stats\n   - Loading state and error fallback implemented\n\nAll components use React hooks (useState, useEffect) for API calls, maintain existing styling, handle loading states gracefully, and preserve responsive design. Frontend running on http://localhost:3006, CMS API on http://localhost:3005.",
+      "type": "error",
+      "tags": [
+        "error",
+        "react",
+        "api",
+        "frontend",
+        "nextjs",
+        "api-integration",
+        "headless-cms",
+        "react-hooks"
+      ],
+      "timestamp": "2025-08-15T18:44:47.952Z",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T18:44:47.952Z",
+      "lastVerified": "2025-08-15T18:44:47.952Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1755284104797_08vtswz0u",
+      "content": "User wants to create git branch with placeholder content for hero editing demo. Need to:\n1. Create new git branch for demo editing\n2. Add placeholder content that's easy to edit in CMS\n3. Make sure content changes are visible on frontend\n4. Prepare for live client demo editing",
+      "type": "general",
+      "tags": [
+        "general",
+        "git-branch",
+        "placeholders",
+        "demo-editing",
+        "client-demo"
+      ],
+      "timestamp": "2025-08-15T18:55:04.797Z",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T18:55:04.797Z",
+      "lastVerified": "2025-08-15T18:55:04.797Z",
+      "status": "fresh"
+    }
+  ],
+  "lastUpdated": "2025-08-15T18:55:04.797Z"
+}
