@@ -4,11 +4,11 @@ import { NextResponse } from 'next/server'
 let heroData = [
   {
     id: '1',
-    title: 'Future Nostalgia',
-    subtitle: 'Electronic Music That Transcends Time',
-    backgroundImage: '/images/hero-bg.jpg',
-    ctaText: 'Listen Now',
-    ctaLink: 'https://spotify.com/futurenostalgia',
+    title: '[EDIT THIS TITLE] - Your Band Name Here',
+    subtitle: '[EDIT THIS SUBTITLE] - Your Tagline or Description',
+    backgroundImage: '/hero-video.mp4',
+    ctaText: '[EDIT BUTTON TEXT] - e.g. Listen Now, Buy Tickets',
+    ctaLink: '[EDIT LINK] - https://your-link-here.com',
     isActive: true,
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),

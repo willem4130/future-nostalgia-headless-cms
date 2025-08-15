@@ -4,20 +4,24 @@ import { NextResponse } from 'next/server'
 let bioData = [
   {
     id: '1',
-    name: 'Alex Future',
-    role: 'Lead Producer & Synthesizer',
-    photo: '/images/bio/alex-future.jpg',
-    shortBio: 'Electronic music visionary with 10+ years crafting otherworldly soundscapes that bridge retro-futurism and cutting-edge production.',
-    fullBio: `Alex Future is the creative mastermind behind Future Nostalgia's signature sound. Starting with a childhood fascination for vintage synthesizers, Alex has evolved into one of the most innovative electronic music producers of the generation.
+    name: '[EDIT BAND MEMBER NAME] - e.g. John Smith',
+    role: '[EDIT ROLE] - e.g. Lead Vocalist, Guitarist, Producer',
+    photo: '/logo1.png',
+    shortBio: '[EDIT SHORT BIO] - Write a brief 1-2 sentence description of this band member that will appear in previews.',
+    fullBio: `[EDIT FULL BIO] - Write a longer biography here. This can include:
 
-With influences ranging from Kraftwerk to Aphex Twin, Alex's approach combines analog warmth with digital precision. The unique production style has earned recognition from major electronic music festivals worldwide.
+• Background and musical journey
+• Influences and musical style  
+• Career highlights and achievements
+• Personal interests or fun facts
+• What they bring to the band
 
-When not in the studio, Alex mentors emerging electronic artists and develops new synthesis techniques that push the boundaries of what's possible in electronic music.`,
+You can write multiple paragraphs and use formatting like bullet points.`,
     socialLinks: {
-      instagram: 'https://instagram.com/alexfuture',
-      twitter: 'https://twitter.com/alexfuture',
-      spotify: 'https://open.spotify.com/artist/alexfuture',
-      soundcloud: 'https://soundcloud.com/alexfuture'
+      instagram: '[EDIT INSTAGRAM] - https://instagram.com/username',
+      twitter: '[EDIT TWITTER] - https://twitter.com/username',
+      spotify: '[EDIT SPOTIFY] - https://open.spotify.com/artist/username',
+      soundcloud: '[EDIT SOUNDCLOUD] - https://soundcloud.com/username'
     },
     featured: true,
     order: 1,
@@ -26,20 +30,24 @@ When not in the studio, Alex mentors emerging electronic artists and develops ne
   },
   {
     id: '2',
-    name: 'Maya Nostalgic',
-    role: 'Vocalist & Visual Artist',
-    photo: '/images/bio/maya-nostalgic.jpg',
-    shortBio: 'Ethereal vocalist and multimedia artist whose voice transcends genres, bringing emotional depth to electronic compositions.',
-    fullBio: `Maya Nostalgic brings the human element to Future Nostalgia's electronic universe. Her haunting vocals and innovative visual art create immersive experiences that transport audiences to other dimensions.
+    name: '[EDIT SECOND MEMBER NAME] - e.g. Jane Doe',
+    role: '[EDIT SECOND ROLE] - e.g. Drummer, Producer, Songwriter',
+    photo: '/logo2.png',
+    shortBio: '[EDIT SHORT BIO FOR MEMBER 2] - Another brief description for the second band member.',
+    fullBio: `[EDIT FULL BIO FOR MEMBER 2] - Write the second member's biography here.
 
-Trained in classical vocals but drawn to experimental music, Maya's voice has been described as "otherworldly" by critics. She also creates all the visual art for the band's releases and live performances.
+• Their musical background
+• What instruments they play
+• Their role in the creative process
+• Previous bands or projects
+• Personal style and influences
 
-Maya's interdisciplinary approach to art has led to collaborations with galleries and art installations around the world, always exploring the intersection of sound and visual beauty.`,
+Add as much detail as you want about this band member.`,
     socialLinks: {
-      instagram: 'https://instagram.com/mayanostalgic',
-      twitter: 'https://twitter.com/mayanostalgic',
-      spotify: 'https://open.spotify.com/artist/mayanostalgic',
-      soundcloud: 'https://soundcloud.com/mayanostalgic'
+      instagram: '[EDIT INSTAGRAM 2] - https://instagram.com/username2',
+      twitter: '[EDIT TWITTER 2] - https://twitter.com/username2',
+      spotify: '[EDIT SPOTIFY 2] - https://open.spotify.com/artist/username2',
+      soundcloud: '[EDIT SOUNDCLOUD 2] - https://soundcloud.com/username2'
     },
     featured: true,
     order: 2,

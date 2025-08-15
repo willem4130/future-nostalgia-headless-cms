@@ -3,16 +3,13 @@
 import { useState, useEffect } from 'react';
 
 interface HeroData {
+  id: string;
   title: string;
-  tagline: string;
-  description: string;
-  logoUrl: string;
-  videoUrl: string;
-  buttons: Array<{
-    text: string;
-    type: string;
-    action: string;
-  }>;
+  subtitle: string;
+  backgroundImage: string;
+  ctaText: string;
+  ctaLink: string;
+  isActive: boolean;
 }
 
 export default function Hero() {
@@ -25,21 +22,21 @@ export default function Hero() {
         const response = await fetch('http://localhost:3005/api/hero');
         if (!response.ok) throw new Error('Failed to fetch hero data');
         const data = await response.json();
-        setHeroData(data);
+        // Extract the first hero item from the API response
+        if (data.docs && data.docs.length > 0) {
+          setHeroData(data.docs[0]);
+        }
       } catch (error) {
         console.error('Error fetching hero data:', error);
         // Fallback to default data
         setHeroData({
-          title: 'FUTURE NOSTALGIA',
-          tagline: 'Dua Lipa Tribute Band',
-          description: 'Bringing the disco-pop magic of Dua Lipa to life with electrifying performances',
-          logoUrl: '/logo1.png',
-          videoUrl: '/hero-video.mp4',
-          buttons: [
-            { text: '🎵 Listen Now', type: 'primary', action: 'listen' },
-            { text: '🎬 Watch Videos', type: 'secondary', action: 'videos' },
-            { text: '🎫 Tour Dates', type: 'secondary', action: 'tour' }
-          ]
+          id: '1',
+          title: '[DEMO MODE] - API Connection Failed',
+          subtitle: 'Using fallback content - Check backend server',
+          backgroundImage: '/hero-video.mp4',
+          ctaText: 'Reload Page',
+          ctaLink: '#',
+          isActive: true
         });
       } finally {
         setLoading(false);
@@ -66,7 +63,7 @@ export default function Hero() {
         playsInline
         className="absolute inset-0 w-full h-full object-cover"
       >
-        <source src={heroData?.videoUrl || '/hero-video.mp4'} type="video/mp4" />
+        <source src={heroData?.backgroundImage || '/hero-video.mp4'} type="video/mp4" />
       </video>
       
       {/* Dark overlay for text readability */}
@@ -81,76 +78,39 @@ export default function Hero() {
         {/* Logo */}
         <div className="mb-8">
           <img 
-            src={heroData?.logoUrl || '/logo1.png'} 
-            alt={heroData?.title || 'Future Nostalgia'} 
+            src="/logo1.png" 
+            alt={heroData?.title || 'Band Logo'} 
             className="h-32 md:h-48 mx-auto mb-4 drop-shadow-2xl"
           />
         </div>
         
         {/* Main heading with neon glow effect */}
         <h1 className="text-4xl md:text-6xl lg:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 mb-6 tracking-tight">
-          {heroData?.title || 'FUTURE NOSTALGIA'}
+          {heroData?.title || '[EDIT THIS TITLE] - Your Band Name Here'}
         </h1>
         
         {/* Glow effect behind text */}
         <div className="absolute inset-0 flex items-center justify-center">
           <h1 className="text-4xl md:text-6xl lg:text-8xl font-black text-purple-400/20 blur-sm tracking-tight">
-            {heroData?.title || 'FUTURE NOSTALGIA'}
+            {heroData?.title || '[EDIT THIS TITLE] - Your Band Name Here'}
           </h1>
         </div>
         
-        {/* Tagline */}
-        <p className="relative text-xl md:text-3xl text-gray-200 mb-8 font-light tracking-wide">
-          {heroData?.tagline || 'Dua Lipa Tribute Band'}
-        </p>
-        
         {/* Subtitle */}
         <p className="relative text-lg md:text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
-          {heroData?.description || 'Bringing the disco-pop magic of Dua Lipa to life with electrifying performances'}
+          {heroData?.subtitle || '[EDIT THIS SUBTITLE] - Your Tagline or Description'}
         </p>
         
-        {/* CTA Buttons */}
-        <div className="relative flex flex-col sm:flex-row gap-6 justify-center items-center">
-          {heroData?.buttons?.map((button, index) => {
-            const isPrimary = button.type === 'primary';
-            const baseClasses = "group px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg";
-            const primaryClasses = "bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white hover:shadow-purple-500/25";
-            const secondaryClasses = index % 2 === 0 
-              ? "border-2 border-purple-400 text-purple-400 hover:bg-purple-400 hover:text-black hover:shadow-purple-400/25"
-              : "border-2 border-pink-400 text-pink-400 hover:bg-pink-400 hover:text-black hover:shadow-pink-400/25";
-            
-            return (
-              <button 
-                key={index}
-                className={`${baseClasses} ${isPrimary ? primaryClasses : secondaryClasses}`}
-              >
-                <span className="flex items-center gap-2">
-                  {button.text}
-                </span>
-              </button>
-            );
-          }) || (
-            // Fallback buttons if no data
-            <>
-              <button className="group bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-purple-500/25">
-                <span className="flex items-center gap-2">
-                  🎵 Listen Now
-                </span>
-              </button>
-              
-              <button className="group border-2 border-purple-400 text-purple-400 hover:bg-purple-400 hover:text-black px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-purple-400/25">
-                <span className="flex items-center gap-2">
-                  🎬 Watch Videos
-                </span>
-              </button>
-              
-              <button className="group border-2 border-pink-400 text-pink-400 hover:bg-pink-400 hover:text-black px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-pink-400/25">
-                <span className="flex items-center gap-2">
-                  🎫 Tour Dates
-                </span>
-              </button>
-            </>
-          )}
+        {/* CTA Button */}
+        <div className="relative flex justify-center">
+          <a 
+            href={heroData?.ctaLink || '#'}
+            className="group bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-purple-500/25"
+          >
+            <span className="flex items-center gap-2">
+              {heroData?.ctaText || '[EDIT BUTTON TEXT] - e.g. Listen Now, Buy Tickets'}
+            </span>
+          </a>
         </div>
       </div>
       

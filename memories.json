@@ -203,7 +203,25 @@
       "lastAccessed": "2025-08-15T18:55:04.797Z",
       "lastVerified": "2025-08-15T18:55:04.797Z",
       "status": "fresh"
+    },
+    {
+      "id": "mem_1755284262211_7k7kqmjhi",
+      "content": "Updating CMS demo content strategy: Using very obvious placeholder text like \"[EDIT THIS TITLE]\", \"[YOUR BAND NAME]\", \"[YOUR VENUE]\" etc. to make it crystal clear what users should edit during the live demo. This ensures clients can immediately see what they can customize and understand the CMS functionality.",
+      "type": "tip",
+      "tags": [
+        "tip",
+        "cms",
+        "demo",
+        "placeholder-content",
+        "client-demo"
+      ],
+      "timestamp": "2025-08-15T18:57:42.211Z",
+      "context": "Future Nostalgia CMS demo branch setup",
+      "accessCount": 0,
+      "lastAccessed": "2025-08-15T18:57:42.211Z",
+      "lastVerified": "2025-08-15T18:57:42.211Z",
+      "status": "fresh"
     }
   ],
-  "lastUpdated": "2025-08-15T18:55:04.797Z"
+  "lastUpdated": "2025-08-15T18:57:42.211Z"
 }
