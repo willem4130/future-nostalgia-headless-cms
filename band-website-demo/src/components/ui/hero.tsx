@@ -19,12 +19,20 @@ export default function Hero() {
   useEffect(() => {
     const fetchHeroData = async () => {
       try {
-        const response = await fetch('http://localhost:3005/api/hero');
+        const response = await fetch('http://localhost:3007/api/hero');
         if (!response.ok) throw new Error('Failed to fetch hero data');
         const data = await response.json();
-        // Extract the first hero item from the API response
-        if (data.docs && data.docs.length > 0) {
-          setHeroData(data.docs[0]);
+        // Handle Payload CMS response format
+        if (data) {
+          setHeroData({
+            id: data.id?.toString() || '1',
+            title: data.title || 'Welcome to Future Nostalgia',
+            subtitle: data.subtitle || 'Experience the sound of tomorrow, today',
+            backgroundImage: '/hero-video.mp4', // Use local video for now
+            ctaText: data.ctaText || 'Listen Now',
+            ctaLink: data.ctaLink || '#music',
+            isActive: true
+          });
         }
       } catch (error) {
         console.error('Error fetching hero data:', error);
@@ -75,26 +83,12 @@ export default function Hero() {
       <div className="absolute top-1/2 right-1/3 w-20 h-20 bg-blue-500/20 rounded-full blur-xl animate-bounce delay-500"></div>
       
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        {/* Logo */}
-        <div className="mb-8">
-          <img 
-            src="/logo1.png" 
-            alt={heroData?.title || 'Band Logo'} 
-            className="h-32 md:h-48 mx-auto mb-4 drop-shadow-2xl"
-          />
-        </div>
         
         {/* Main heading with neon glow effect */}
         <h1 className="text-4xl md:text-6xl lg:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 mb-6 tracking-tight">
           {heroData?.title || '[EDIT THIS TITLE] - Your Band Name Here'}
         </h1>
         
-        {/* Glow effect behind text */}
-        <div className="absolute inset-0 flex items-center justify-center">
-          <h1 className="text-4xl md:text-6xl lg:text-8xl font-black text-purple-400/20 blur-sm tracking-tight">
-            {heroData?.title || '[EDIT THIS TITLE] - Your Band Name Here'}
-          </h1>
-        </div>
         
         {/* Subtitle */}
         <p className="relative text-lg md:text-xl text-gray-300 mb-12 max-w-2xl mx-auto">

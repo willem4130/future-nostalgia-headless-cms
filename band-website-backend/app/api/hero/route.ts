@@ -1,30 +1,41 @@
 import { NextResponse } from 'next/server'
+import { promises as fs } from 'fs'
+import path from 'path'
 
-// In-memory data for demo - in production this would be in a database
-let heroData = [
-  {
-    id: '1',
-    title: '[EDIT THIS TITLE] - Your Band Name Here',
-    subtitle: '[EDIT THIS SUBTITLE] - Your Tagline or Description',
-    backgroundImage: '/hero-video.mp4',
-    ctaText: '[EDIT BUTTON TEXT] - e.g. Listen Now, Buy Tickets',
-    ctaLink: '[EDIT LINK] - https://your-link-here.com',
-    isActive: true,
-    createdAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+const CMS_DATA_PATH = path.join(process.cwd(), '..', 'admin-cms', 'data', 'hero.json')
+
+// Default hero data if CMS file doesn't exist
+const DEFAULT_HERO = {
+  id: '1',
+  title: 'Welcome to Future Nostalgia',
+  subtitle: 'Experience the sound of tomorrow, today',
+  backgroundImage: '/hero-video.mp4',
+  ctaText: 'Listen Now',
+  ctaLink: '#music',
+  isActive: true,
+  createdAt: new Date().toISOString(),
+  updatedAt: new Date().toISOString(),
+}
+
+async function readCMSData() {
+  try {
+    const data = await fs.readFile(CMS_DATA_PATH, 'utf-8')
+    const cmsData = JSON.parse(data)
+    // Add timestamps for compatibility with frontend expectations
+    return {
+      ...cmsData,
+      createdAt: cmsData.createdAt || new Date().toISOString(),
+      updatedAt: cmsData.updatedAt || new Date().toISOString(),
+    }
+  } catch (error) {
+    console.log('CMS data not found, using default:', error.message)
+    return DEFAULT_HERO
   }
-]
+}
 
 export async function GET() {
-  return NextResponse.json({
-    docs: heroData,
-    totalDocs: heroData.length,
-    limit: 10,
-    page: 1,
-    totalPages: 1,
-    hasNextPage: false,
-    hasPrevPage: false,
-  })
+  const heroData = await readCMSData()
+  return NextResponse.json(heroData)
 }
 
 export async function POST(request: Request) {

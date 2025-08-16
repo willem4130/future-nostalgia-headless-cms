@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "title": "TEST - Welcome to Our Band",
+  "subtitle": "This is a test from the CMS",
+  "ctaText": "Listen Now",
+  "ctaLink": "#music",
+  "backgroundImage": "/hero-video.mp4",
+  "isActive": true
+}
